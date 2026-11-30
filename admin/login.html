@@ -37,11 +37,16 @@
         }
 
         input {
+            display: block;
             width: 100%;
             padding: 13px;
             margin-top: 12px;
             border: 1px solid #ccc;
             border-radius: 6px;
+            font-size: 16px;
+            background: white;
+            color: black;
+            pointer-events: auto;
         }
 
         button {
@@ -63,6 +68,7 @@
             text-align: center;
             margin-top: 15px;
             color: red;
+            word-break: break-word;
         }
     </style>
 </head>
@@ -78,6 +84,7 @@
                 type="email"
                 id="email"
                 placeholder="Admin email"
+                autocomplete="email"
                 required
             >
 
@@ -85,55 +92,63 @@
                 type="password"
                 id="password"
                 placeholder="Password"
+                autocomplete="current-password"
                 required
             >
 
-            <button type="submit">Login</button>
+            <button type="submit" id="loginButton">Login</button>
         </form>
 
         <p id="message"></p>
     </div>
-<script>
-    const SUPABASE_URL = "https://fcxfcctbesnadmpwayis.supabase.co";
 
-    const SUPABASE_KEY = "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE";
+    <script>
+        const SUPABASE_URL = "https://fcxfcctbesnadmpwayis.supabase.co";
 
-    const supabaseClient = window.supabase.createClient(
-        SUPABASE_URL,
-        SUPABASE_KEY
-    );
+        const SUPABASE_KEY = "sb_publishable_NbeA_q13k45F779ye7nCsQ_6VDgX6ob";
 
-    const loginForm = document.getElementById("loginForm");
-    const message = document.getElementById("message");
+        const supabaseClient = window.supabase.createClient(
+            SUPABASE_URL,
+            SUPABASE_KEY
+        );
 
-    loginForm.addEventListener("submit", async function(event) {
-        event.preventDefault();
+        const loginForm = document.getElementById("loginForm");
+        const message = document.getElementById("message");
+        const loginButton = document.getElementById("loginButton");
 
-        const email = document.getElementById("email").value;
-        const password = document.getElementById("password").value;
+        loginForm.addEventListener("submit", async function(event) {
+            event.preventDefault();
 
-        message.textContent = "Logging in...";
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
 
-        const { data, error } = await supabaseClient.auth.signInWithPassword({
-            email: email,
-            password: password
+            message.style.color = "black";
+            message.textContent = "Logging in...";
+            loginButton.disabled = true;
+
+            try {
+                const { data, error } =
+                    await supabaseClient.auth.signInWithPassword({
+                        email: email,
+                        password: password
+                    });
+
+                if (error) {
+                    message.style.color = "red";
+                    message.textContent = error.message;
+                    loginButton.disabled = false;
+                    return;
+                }
+
+                window.location.href = "index.html";
+
+            } catch (err) {
+                message.style.color = "red";
+                message.textContent = "Something went wrong. Please try again.";
+                loginButton.disabled = false;
+            }
         });
+    </script>
 
-        if (error) {
-            message.textContent = error.message;
-            return;
-        }
-
-        window.location.href = "index.html";
-    });
-    // Admin session protection
-(async function() {
-    const { data, error } = await supabaseClient.auth.getSession();
-
-    if (error || !data.session) {
-        window.location.href = "login.html";
-    }
-})();
-</script>
 </body>
 </html>
