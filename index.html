@@ -1,10 +1,12 @@
+<!DOCTYPE html>
+<html lang="ta">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Daily Happens | Independent News Channel</title>
 
-   <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <meta name="description" content="Daily Happens — Independent news channel bringing you Tamil Nadu, India, World, Politics, Business, Technology, Sports and Cinema news.">
 
     <style>
@@ -25,9 +27,7 @@
             color: inherit;
         }
 
-        /* =========================
-           LANGUAGE SYSTEM
-        ========================= */
+        /* LANGUAGE SYSTEM */
 
         .english {
             display: none;
@@ -41,9 +41,7 @@
             display: inline !important;
         }
 
-        /* =========================
-           TOP BAR
-        ========================= */
+        /* TOP BAR */
 
         .top-bar {
             background: #111;
@@ -55,11 +53,9 @@
         .top-inner {
             max-width: 1200px;
             margin: auto;
-
             display: flex;
             align-items: center;
             justify-content: space-between;
-
             gap: 20px;
         }
 
@@ -82,9 +78,7 @@
             color: #ff3333;
         }
 
-        /* =========================
-           LANGUAGE BUTTONS
-        ========================= */
+        /* LANGUAGE BUTTONS */
 
         .language-switch {
             display: flex;
@@ -95,13 +89,9 @@
             border: 1px solid #777;
             background: transparent;
             color: white;
-
             padding: 5px 10px;
-
             border-radius: 4px;
-
             cursor: pointer;
-
             font-size: 12px;
         }
 
@@ -110,59 +100,43 @@
             border-color: #b40000;
         }
 
-        /* =========================
-           HEADER
-        ========================= */
+        /* HEADER */
 
         .header {
             background: white;
             padding: 22px 20px;
-
             border-bottom: 1px solid #ddd;
         }
 
         .header-inner {
             max-width: 1200px;
             margin: auto;
-
             text-align: center;
         }
 
         .logo {
             width: 180px;
             max-width: 70%;
-
             display: block;
-
             margin: auto;
         }
 
-        /* =========================
-           NAVIGATION
-        ========================= */
+        /* NAVIGATION */
 
         .navigation {
             width: 100%;
-
             background: white;
-
             border-bottom: 1px solid #ddd;
-
             position: sticky;
             top: 0;
-
             z-index: 1000;
         }
 
         .nav-inner {
             max-width: 1200px;
-
             margin: auto;
-
             display: flex;
-
             overflow-x: auto;
-
             scrollbar-width: none;
         }
 
@@ -172,82 +146,62 @@
 
         .nav-inner a {
             position: relative;
-
             padding: 16px 18px;
-
             white-space: nowrap;
-
             font-size: 14px;
-
             font-weight: 600;
         }
 
         .nav-inner a:hover {
             color: #b40000;
-
             background: #fafafa;
         }
 
         .nav-inner a::after {
             content: "";
-
             position: absolute;
-
             left: 18px;
             right: 18px;
             bottom: 0;
-
             height: 3px;
-
             background: #b40000;
-
             transform: scaleX(0);
-
             transition: 0.25s;
         }
 
         .nav-inner a:hover::after {
             transform: scaleX(1);
         }
-                /* =========================
-           BREAKING NEWS
-        ========================= */
+
+        /* BREAKING NEWS */
 
         .breaking {
             background: #b40000;
             color: white;
-
             overflow: hidden;
         }
 
         .breaking-inner {
             max-width: 1200px;
             margin: auto;
-
             display: flex;
             align-items: center;
         }
 
         .breaking-label {
             background: #850000;
-
             padding: 13px 18px;
-
             font-weight: bold;
-
             white-space: nowrap;
         }
 
         .ticker {
             padding-left: 20px;
-
             white-space: nowrap;
-
             animation: tickerMove 22s linear infinite;
         }
 
         @keyframes tickerMove {
-
             0% {
                 transform: translateX(100%);
             }
@@ -257,40 +211,28 @@
             }
         }
 
-        /* =========================
-           CONTAINER
-        ========================= */
+        /* CONTAINER */
 
         .container {
             max-width: 1200px;
-
             margin: 40px auto;
-
             padding: 0 20px;
         }
 
-        /* =========================
-           HERO
-        ========================= */
+        /* HERO */
 
         .hero {
             background: white;
-
             border-radius: 10px;
-
             overflow: hidden;
-
             margin-bottom: 45px;
-
             box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
         }
 
         .hero-image {
             width: 100%;
             height: 390px;
-
             object-fit: cover;
-
             display: block;
         }
 
@@ -300,66 +242,44 @@
 
         .hero-category {
             color: #b40000;
-
             font-size: 13px;
-
             font-weight: bold;
-
             margin-bottom: 10px;
         }
 
         .hero-title {
             font-size: 32px;
-
             line-height: 1.35;
         }
 
         .hero-description {
             margin-top: 12px;
-
             color: #666;
-
             line-height: 1.7;
         }
 
-        /* =========================
-           SECTION TITLE
-        ========================= */
+        /* SECTION TITLE */
 
         .section-title {
             margin: 45px 0 20px;
-
             font-size: 25px;
-
             border-bottom: 2px solid #b40000;
-
             padding-bottom: 10px;
         }
 
-        /* =========================
-           NEWS GRID
-        ========================= */
+        /* NEWS GRID */
 
         .news-grid {
             display: grid;
-
-            grid-template-columns:
-                repeat(3, 1fr);
-
+            grid-template-columns: repeat(3, 1fr);
             gap: 24px;
         }
 
         .news-card {
             background: white;
-
             border-radius: 8px;
-
             overflow: hidden;
-
-            box-shadow:
-                0 3px 15px
-                rgba(0, 0, 0, 0.08);
-
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
             transition: 0.3s;
         }
 
@@ -369,11 +289,8 @@
 
         .news-image {
             width: 100%;
-
             height: 210px;
-
             object-fit: cover;
-
             display: block;
         }
 
@@ -383,60 +300,42 @@
 
         .category {
             color: #b40000;
-
             font-size: 12px;
-
             font-weight: bold;
-
             margin-bottom: 8px;
         }
 
         .card-content h2 {
             font-size: 19px;
-
             line-height: 1.45;
         }
 
         .card-content p {
             margin-top: 10px;
-
             color: #666;
-
             line-height: 1.6;
         }
 
-        /* =========================
-           CATEGORY STRIP
-        ========================= */
+        /* CATEGORY STRIP */
 
         .category-grid {
             display: grid;
-
-            grid-template-columns:
-                repeat(4, 1fr);
-
+            grid-template-columns: repeat(4, 1fr);
             gap: 15px;
         }
 
         .category-box {
             background: white;
-
             padding: 25px 15px;
-
             text-align: center;
-
             border-radius: 8px;
-
             border: 1px solid #eee;
-
             transition: 0.25s;
         }
 
         .category-box:hover {
             border-color: #b40000;
-
             color: #b40000;
-
             transform: translateY(-3px);
         }
 
@@ -444,136 +343,90 @@
             font-size: 17px;
         }
 
-        /* =========================
-           VIDEOS
-        ========================= */
+        /* VIDEOS */
 
         .video-grid {
             display: grid;
-
-            grid-template-columns:
-                repeat(3, 1fr);
-
+            grid-template-columns: repeat(3, 1fr);
             gap: 24px;
         }
 
         .video-card {
             background: white;
-
             border-radius: 8px;
-
             overflow: hidden;
-
-            box-shadow:
-                0 3px 15px
-                rgba(0, 0, 0, 0.08);
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
         }
 
         .video-thumbnail {
             position: relative;
-
             display: block;
         }
 
         .video-image {
             width: 100%;
-
             height: 210px;
-
             object-fit: cover;
-
             display: block;
         }
 
         .play-button {
             position: absolute;
-
             left: 50%;
             top: 50%;
-
-            transform:
-                translate(-50%, -50%);
-
+            transform: translate(-50%, -50%);
             width: 58px;
             height: 58px;
-
             border-radius: 50%;
-
             background: #b40000;
-
             color: white;
-
             display: flex;
-
             align-items: center;
-
             justify-content: center;
-
             font-size: 24px;
         }
 
-        /* =========================
-           VIEW ALL
-        ========================= */
+        /* VIEW ALL */
 
         .view-all {
             display: inline-block;
-
             margin-top: 20px;
-
             padding: 11px 18px;
-
             border: 1px solid #b40000;
-
             color: #b40000;
-
             border-radius: 5px;
-
             font-size: 14px;
         }
 
         .view-all:hover {
             background: #b40000;
-
             color: white;
         }
 
-        /* =========================
-           FOOTER
-        ========================= */
+        /* FOOTER */
 
         footer {
             margin-top: 60px;
-
             background: #111;
-
             color: white;
-
             text-align: center;
-
             padding: 35px 20px;
         }
 
         .footer-brand {
             font-size: 20px;
-
             font-weight: bold;
-
             margin-bottom: 8px;
         }
 
         .footer-text {
             color: #aaa;
-
             font-size: 13px;
         }
 
-        /* =========================
-           MOBILE
-        ========================= */
+        /* MOBILE */
 
         @media (max-width: 850px) {
-
             .news-grid,
             .video-grid {
                 grid-template-columns: 1fr 1fr;
@@ -589,13 +442,11 @@
 
             .top-inner {
                 flex-wrap: wrap;
-
                 justify-content: center;
             }
         }
 
         @media (max-width: 550px) {
-
             .news-grid,
             .video-grid,
             .category-grid {
@@ -616,7 +467,6 @@
 
             .nav-inner a {
                 padding: 13px 14px;
-
                 font-size: 13px;
             }
 
@@ -626,15 +476,11 @@
         }
     </style>
 </head>
-
-
 <body>
-    <!-- =====================================================
-     TOP BAR
-===================================================== -->
+
+<!-- TOP BAR -->
 
 <div class="top-bar">
-
     <div class="top-inner">
 
         <span class="brand-small">
@@ -643,27 +489,19 @@
 
         <div class="social-links">
 
-            <a
-                href="https://instagram.com/daily.happens"
-                target="_blank">
+            <a href="https://instagram.com/daily.happens" target="_blank">
                 Instagram
             </a>
 
-            <a
-                href="https://facebook.com/share/196dqkZQZC/"
-                target="_blank">
+            <a href="https://facebook.com/share/196dqkZQZC/" target="_blank">
                 Facebook
             </a>
 
-            <a
-                href="https://x.com/DailyHappean"
-                target="_blank">
+            <a href="https://x.com/DailyHappean" target="_blank">
                 X
             </a>
 
-            <a
-                href="https://youtube.com/@daily.happens"
-                target="_blank">
+            <a href="https://youtube.com/@daily.happens" target="_blank">
                 YouTube
             </a>
 
@@ -671,42 +509,28 @@
 
         <div class="language-switch">
 
-            <button
-                id="tamilBtn"
-                class="language-btn active"
-                type="button">
+            <button id="tamilBtn" class="language-btn active" type="button">
                 தமிழ்
             </button>
 
-            <button
-                id="englishBtn"
-                class="language-btn"
-                type="button">
+            <button id="englishBtn" class="language-btn" type="button">
                 English
             </button>
 
         </div>
 
     </div>
-
 </div>
 
 
-<!-- =====================================================
-     HEADER
-===================================================== -->
+<!-- HEADER -->
 
 <header class="header">
 
     <div class="header-inner">
 
         <a href="index.html">
-
-            <img
-                src="logo.jpg"
-                alt="Daily Happens"
-                class="logo">
-
+            <img src="logo.jpg" alt="Daily Happens" class="logo">
         </a>
 
     </div>
@@ -714,132 +538,60 @@
 </header>
 
 
-<!-- =====================================================
-     NAVIGATION
-===================================================== -->
+<!-- NAVIGATION -->
 
 <nav class="navigation">
 
     <div class="nav-inner">
 
         <a href="index.html">
-
-            <span class="tamil">
-                முகப்பு
-            </span>
-
-            <span class="english">
-                Home
-            </span>
-
+            <span class="tamil">முகப்பு</span>
+            <span class="english">Home</span>
         </a>
 
         <a href="#latest">
-
-            <span class="tamil">
-                சமீபத்திய செய்திகள்
-            </span>
-
-            <span class="english">
-                Latest News
-            </span>
-
+            <span class="tamil">சமீபத்திய செய்திகள்</span>
+            <span class="english">Latest News</span>
         </a>
 
         <a href="tamil-nadu.html">
-
-            <span class="tamil">
-                தமிழ்நாடு
-            </span>
-
-            <span class="english">
-                Tamil Nadu
-            </span>
-
+            <span class="tamil">தமிழ்நாடு</span>
+            <span class="english">Tamil Nadu</span>
         </a>
 
         <a href="india.html">
-
-            <span class="tamil">
-                இந்தியா
-            </span>
-
-            <span class="english">
-                India
-            </span>
-
+            <span class="tamil">இந்தியா</span>
+            <span class="english">India</span>
         </a>
 
         <a href="world.html">
-
-            <span class="tamil">
-                உலகம்
-            </span>
-
-            <span class="english">
-                World
-            </span>
-
+            <span class="tamil">உலகம்</span>
+            <span class="english">World</span>
         </a>
 
         <a href="politics.html">
-
-            <span class="tamil">
-                அரசியல்
-            </span>
-
-            <span class="english">
-                Politics
-            </span>
-
+            <span class="tamil">அரசியல்</span>
+            <span class="english">Politics</span>
         </a>
 
         <a href="business.html">
-
-            <span class="tamil">
-                வணிகம்
-            </span>
-
-            <span class="english">
-                Business
-            </span>
-
+            <span class="tamil">வணிகம்</span>
+            <span class="english">Business</span>
         </a>
 
         <a href="technology.html">
-
-            <span class="tamil">
-                தொழில்நுட்பம்
-            </span>
-
-            <span class="english">
-                Technology
-            </span>
-
+            <span class="tamil">தொழில்நுட்பம்</span>
+            <span class="english">Technology</span>
         </a>
 
         <a href="sports.html">
-
-            <span class="tamil">
-                விளையாட்டு
-            </span>
-
-            <span class="english">
-                Sports
-            </span>
-
+            <span class="tamil">விளையாட்டு</span>
+            <span class="english">Sports</span>
         </a>
 
         <a href="cinema.html">
-
-            <span class="tamil">
-                சினிமா
-            </span>
-
-            <span class="english">
-                Cinema
-            </span>
-
+            <span class="tamil">சினிமா</span>
+            <span class="english">Cinema</span>
         </a>
 
     </div>
@@ -847,24 +599,15 @@
 </nav>
 
 
-<!-- =====================================================
-     BREAKING NEWS
-===================================================== -->
+<!-- BREAKING NEWS -->
 
 <div class="breaking">
 
     <div class="breaking-inner">
 
         <div class="breaking-label">
-
-            <span class="tamil">
-                முக்கிய செய்திகள்
-            </span>
-
-            <span class="english">
-                BREAKING
-            </span>
-
+            <span class="tamil">முக்கிய செய்திகள்</span>
+            <span class="english">BREAKING</span>
         </div>
 
         <div class="ticker">
@@ -884,16 +627,12 @@
 </div>
 
 
-<!-- =====================================================
-     MAIN CONTENT
-===================================================== -->
+<!-- MAIN CONTENT -->
 
 <main class="container">
 
 
-<!-- =====================================================
-     HERO
-===================================================== -->
+<!-- HERO -->
 
 <section class="hero">
 
@@ -907,15 +646,8 @@
         <div class="hero-content">
 
             <div class="hero-category">
-
-                <span class="tamil">
-                    முக்கிய செய்தி
-                </span>
-
-                <span class="english">
-                    TOP STORY
-                </span>
-
+                <span class="tamil">முக்கிய செய்தி</span>
+                <span class="english">TOP STORY</span>
             </div>
 
             <h1 class="hero-title">
@@ -952,13 +684,7 @@
 </section>
 
 
-<!-- =====================================================
-     LATEST NEWS
-===================================================== -->
-
-<!-- =====================================================
-     LATEST NEWS - SUPABASE
-===================================================== -->
+<!-- LATEST NEWS - SUPABASE -->
 
 <section id="latest">
 
@@ -991,37 +717,18 @@
     </div>
 
 </section>
-                        
-                        
-
-                       
 
 
-       
-
-                        
-                    
-                            
-
-                
-<!-- =====================================================
-     TAMIL NADU FEATURED
-===================================================== -->
+<!-- TAMIL NADU FEATURED -->
 
 <section>
 
     <h2 class="section-title">
 
-        <span class="tamil">
-            தமிழ்நாடு
-        </span>
-
-        <span class="english">
-            Tamil Nadu
-        </span>
+        <span class="tamil">தமிழ்நாடு</span>
+        <span class="english">Tamil Nadu</span>
 
     </h2>
-
 
     <a href="tamil-nadu.html">
 
@@ -1035,15 +742,8 @@
             <div class="card-content">
 
                 <div class="category">
-
-                    <span class="tamil">
-                        தமிழ்நாடு
-                    </span>
-
-                    <span class="english">
-                        Tamil Nadu
-                    </span>
-
+                    <span class="tamil">தமிழ்நாடு</span>
+                    <span class="english">Tamil Nadu</span>
                 </div>
 
                 <h2>
@@ -1077,7 +777,6 @@
 
     </a>
 
-
     <a href="tamil-nadu.html" class="view-all">
 
         <span class="tamil">
@@ -1093,25 +792,16 @@
 </section>
 
 
-
-<!-- =====================================================
-     INDIA NEWS
-===================================================== -->
+<!-- INDIA NEWS -->
 
 <section>
 
     <h2 class="section-title">
 
-        <span class="tamil">
-            இந்தியா
-        </span>
-
-        <span class="english">
-            India
-        </span>
+        <span class="tamil">இந்தியா</span>
+        <span class="english">India</span>
 
     </h2>
-
 
     <div class="news-grid">
 
@@ -1130,15 +820,8 @@
                 <div class="card-content">
 
                     <div class="category">
-
-                        <span class="tamil">
-                            இந்தியா
-                        </span>
-
-                        <span class="english">
-                            India
-                        </span>
-
+                        <span class="tamil">இந்தியா</span>
+                        <span class="english">India</span>
                     </div>
 
                     <h2>
@@ -1187,15 +870,8 @@
                 <div class="card-content">
 
                     <div class="category">
-
-                        <span class="tamil">
-                            இந்தியா
-                        </span>
-
-                        <span class="english">
-                            India
-                        </span>
-
+                        <span class="tamil">இந்தியா</span>
+                        <span class="english">India</span>
                     </div>
 
                     <h2>
@@ -1244,15 +920,8 @@
                 <div class="card-content">
 
                     <div class="category">
-
-                        <span class="tamil">
-                            இந்தியா
-                        </span>
-
-                        <span class="english">
-                            India
-                        </span>
-
+                        <span class="tamil">இந்தியா</span>
+                        <span class="english">India</span>
                     </div>
 
                     <h2>
@@ -1288,7 +957,6 @@
 
     </div>
 
-
     <a href="india.html" class="view-all">
 
         <span class="tamil">
@@ -1304,185 +972,98 @@
 </section>
 
 
-
-<!-- =====================================================
-     CATEGORY STRIP
-===================================================== -->
+<!-- CATEGORY STRIP -->
 
 <section>
 
     <h2 class="section-title">
 
-        <span class="tamil">
-            செய்தி பிரிவுகள்
-        </span>
-
-        <span class="english">
-            News Categories
-        </span>
+        <span class="tamil">செய்தி பிரிவுகள்</span>
+        <span class="english">News Categories</span>
 
     </h2>
-
 
     <div class="category-grid">
 
 
         <a href="tamil-nadu.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    தமிழ்நாடு
-                </span>
-
-                <span class="english">
-                    Tamil Nadu
-                </span>
-
+                <span class="tamil">தமிழ்நாடு</span>
+                <span class="english">Tamil Nadu</span>
             </h3>
-
         </a>
 
 
         <a href="india.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    இந்தியா
-                </span>
-
-                <span class="english">
-                    India
-                </span>
-
+                <span class="tamil">இந்தியா</span>
+                <span class="english">India</span>
             </h3>
-
         </a>
 
 
         <a href="world.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    உலகம்
-                </span>
-
-                <span class="english">
-                    World
-                </span>
-
+                <span class="tamil">உலகம்</span>
+                <span class="english">World</span>
             </h3>
-
         </a>
 
 
         <a href="politics.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    அரசியல்
-                </span>
-
-                <span class="english">
-                    Politics
-                </span>
-
+                <span class="tamil">அரசியல்</span>
+                <span class="english">Politics</span>
             </h3>
-
         </a>
 
 
         <a href="business.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    வணிகம்
-                </span>
-
-                <span class="english">
-                    Business
-                </span>
-
+                <span class="tamil">வணிகம்</span>
+                <span class="english">Business</span>
             </h3>
-
         </a>
 
 
         <a href="technology.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    தொழில்நுட்பம்
-                </span>
-
-                <span class="english">
-                    Technology
-                </span>
-
+                <span class="tamil">தொழில்நுட்பம்</span>
+                <span class="english">Technology</span>
             </h3>
-
         </a>
 
 
         <a href="sports.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    விளையாட்டு
-                </span>
-
-                <span class="english">
-                    Sports
-                </span>
-
+                <span class="tamil">விளையாட்டு</span>
+                <span class="english">Sports</span>
             </h3>
-
         </a>
 
 
         <a href="cinema.html" class="category-box">
-
             <h3>
-
-                <span class="tamil">
-                    சினிமா
-                </span>
-
-                <span class="english">
-                    Cinema
-                </span>
-
+                <span class="tamil">சினிமா</span>
+                <span class="english">Cinema</span>
             </h3>
-
         </a>
 
     </div>
 
 </section>
-<!-- =====================================================
-     VIDEOS
-===================================================== -->
+
+
+<!-- VIDEOS -->
 
 <section>
 
     <h2 class="section-title">
 
-        <span class="tamil">
-            வீடியோக்கள்
-        </span>
-
-        <span class="english">
-            Videos
-        </span>
+        <span class="tamil">வீடியோக்கள்</span>
+        <span class="english">Videos</span>
 
     </h2>
-
 
     <div class="video-grid">
 
@@ -1500,25 +1081,15 @@
                         class="video-image"
                         alt="India News Video">
 
-                    <div class="play-button">
-                        ▶
-                    </div>
+                    <div class="play-button">▶</div>
 
                 </div>
-
 
                 <div class="card-content">
 
                     <div class="category">
-
-                        <span class="tamil">
-                            இந்தியா
-                        </span>
-
-                        <span class="english">
-                            India
-                        </span>
-
+                        <span class="tamil">இந்தியா</span>
+                        <span class="english">India</span>
                     </div>
 
                     <h2>
@@ -1553,25 +1124,15 @@
                         class="video-image"
                         alt="Tamil Nadu News Video">
 
-                    <div class="play-button">
-                        ▶
-                    </div>
+                    <div class="play-button">▶</div>
 
                 </div>
-
 
                 <div class="card-content">
 
                     <div class="category">
-
-                        <span class="tamil">
-                            தமிழ்நாடு
-                        </span>
-
-                        <span class="english">
-                            Tamil Nadu
-                        </span>
-
+                        <span class="tamil">தமிழ்நாடு</span>
+                        <span class="english">Tamil Nadu</span>
                     </div>
 
                     <h2>
@@ -1606,25 +1167,15 @@
                         class="video-image"
                         alt="World News Video">
 
-                    <div class="play-button">
-                        ▶
-                    </div>
+                    <div class="play-button">▶</div>
 
                 </div>
-
 
                 <div class="card-content">
 
                     <div class="category">
-
-                        <span class="tamil">
-                            உலகம்
-                        </span>
-
-                        <span class="english">
-                            World
-                        </span>
-
+                        <span class="tamil">உலகம்</span>
+                        <span class="english">World</span>
                     </div>
 
                     <h2>
@@ -1650,9 +1201,7 @@
 </section>
 
 
-<!-- =====================================================
-     FOOTER
-===================================================== -->
+<!-- FOOTER -->
 
 <footer>
 
@@ -1673,24 +1222,18 @@
     </div>
 
     <div class="footer-text" style="margin-top:10px;">
-
         © 2026 Daily Happens. All Rights Reserved.
-
     </div>
 
 </footer>
 
-
 </main>
-<!-- =====================================================
-     LANGUAGE SWITCHING
-===================================================== -->
+<!-- LANGUAGE SWITCHING -->
 
 <script>
 
     const tamilBtn = document.getElementById("tamilBtn");
     const englishBtn = document.getElementById("englishBtn");
-
 
     function showTamil() {
 
@@ -1706,7 +1249,6 @@
 
     }
 
-
     function showEnglish() {
 
         document.body.classList.add("english-mode");
@@ -1721,25 +1263,13 @@
 
     }
 
-
-    tamilBtn.addEventListener(
-        "click",
-        showTamil
-    );
-
-
-    englishBtn.addEventListener(
-        "click",
-        showEnglish
-    );
-
+    tamilBtn.addEventListener("click", showTamil);
+    englishBtn.addEventListener("click", showEnglish);
 
     /* Remember the user's language */
 
     if (
-        localStorage.getItem(
-            "dailyHappensLanguage"
-        ) === "english"
+        localStorage.getItem("dailyHappensLanguage") === "english"
     ) {
 
         showEnglish();
@@ -1753,6 +1283,140 @@
 </script>
 
 
-</body>
+<!-- SUPABASE NEWS CONNECTION -->
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+
+    const SUPABASE_URL = "https://fcxfcctbesnadmpwayis.supabase.co";
+
+    const SUPABASE_KEY = "sb_publishable_NbeA_q13k45F779ye7nCsQ_6VDgX6ob";
+
+    const supabaseClient = window.supabase.createClient(
+        SUPABASE_URL,
+        SUPABASE_KEY
+    );
+
+
+    async function loadLatestNews() {
+
+        const newsGrid = document.getElementById("latestNewsGrid");
+
+        if (!newsGrid) return;
+
+        try {
+
+            const { data, error } = await supabaseClient
+                .from("news")
+                .select("*")
+                .order("created_at", { ascending: false });
+
+            if (error) {
+                throw error;
+            }
+
+            if (!data || data.length === 0) {
+
+                newsGrid.innerHTML = `
+                    <p style="padding:20px;">
+                        <span class="tamil">செய்திகள் இல்லை.</span>
+                        <span class="english">No news published yet.</span>
+                    </p>
+                `;
+
+                return;
+            }
+
+            newsGrid.innerHTML = "";
+
+            data.forEach(news => {
+
+                const card = document.createElement("article");
+                card.className = "news-card";
+
+                /* NEWS IMAGE */
+
+                const image = document.createElement("img");
+
+                image.className = "news-image";
+                image.src = news.image_url || "";
+                image.alt = news.title_english || news.title_tamil || "News";
+                image.loading = "lazy";
+
+                /* CARD CONTENT */
+
+                const content = document.createElement("div");
+                content.className = "card-content";
+
+                /* CATEGORY */
+
+                const category = document.createElement("div");
+
+                category.className = "category";
+                category.textContent = news.category || "News";
+
+                /* TITLE */
+
+                const title = document.createElement("h2");
+
+                const tamilTitle = document.createElement("span");
+                tamilTitle.className = "tamil";
+                tamilTitle.textContent = news.title_tamil || "";
+
+                const englishTitle = document.createElement("span");
+                englishTitle.className = "english";
+                englishTitle.textContent = news.title_english || "";
+
+                title.appendChild(tamilTitle);
+                title.appendChild(englishTitle);
+
+                /* DESCRIPTION */
+
+                const description = document.createElement("p");
+
+                const tamilDescription = document.createElement("span");
+                tamilDescription.className = "tamil";
+                tamilDescription.textContent = news.content_tamil || "";
+
+                const englishDescription = document.createElement("span");
+                englishDescription.className = "english";
+                englishDescription.textContent = news.content_english || "";
+
+                description.appendChild(tamilDescription);
+                description.appendChild(englishDescription);
+
+                /* BUILD CARD */
+
+                content.appendChild(category);
+                content.appendChild(title);
+                content.appendChild(description);
+
+                card.appendChild(image);
+                card.appendChild(content);
+
+                newsGrid.appendChild(card);
+
+            });
+
+        } catch (error) {
+
+            console.error("News loading error:", error);
+
+            newsGrid.innerHTML = `
+                <p style="padding:20px;color:#b40000;">
+                    <span class="tamil">செய்திகளை ஏற்ற முடியவில்லை.</span>
+                    <span class="english">Unable to load news. Please try again later.</span>
+                </p>
+            `;
+
+        }
+
+    }
+
+    loadLatestNews();
+
+</script>
+
+</body>
 </html>
